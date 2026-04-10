@@ -1,0 +1,30 @@
+body {
+    margin: 0;
+    color: #82A5CA; /* for the word contrast, it is chosen from a color palette in the background image */
+    text-align: center;
+    font-family: "Orbitron", sans-serif; /* here the orbitron google font */
+}
+/* padding doesn't work with body */
+#hero {
+    background-image: url("images/galaxy.webp");
+    background-size: cover; /* the size of the background and our browser is the same */
+    padding: 10px 0 40px 0;
+}
+
+#main-logo {
+    width: 100px;
+}
+
+.btn {
+    padding: 6px 12px;
+    background: white;
+    border: none;
+    font-family: "Orbitron", sans-serif; /* we repeat it here because the button didn't inherit
+    (didn't change the font) so we repeated it again */
+    color: #82A5CA; /* it is chosen from a color palette in the background image */
+    font-weight: 800; /* or we can say font-weight: bold */
+}
+
+.underline {
+    border-bottom: 4px solid white;
+}
